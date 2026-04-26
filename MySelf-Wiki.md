@@ -6,7 +6,7 @@ Welcome to the MySelf Wiki !
 
 Ton wiki sera organisé en 7 pages principales, chacune courte, utile, opérationnelle, et cohérente avec la philosophie MySelf.
 
-`
+```text
 Home
 ├── 01_Introduction
 ├── 02_Identite
@@ -15,7 +15,7 @@ Home
 ├── 05_Routines
 ├── 06_Tracking
 └── 07_Architecture
-`
+```
 
 ---
 
